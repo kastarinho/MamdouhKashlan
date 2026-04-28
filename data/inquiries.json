@@ -1,0 +1,13 @@
+[
+  {
+    "id": "inq_1777321753167_zjz2zy",
+    "name": "Test User",
+    "email": "test@example.com",
+    "subject": "Hello",
+    "message": "Smoke test message",
+    "type": "collector",
+    "whatsapp": false,
+    "createdAt": "2026-04-27T20:29:13.167Z",
+    "read": false
+  }
+]

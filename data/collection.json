@@ -1,0 +1,218 @@
+[
+  {
+    "id": "damascene-prayer-rug",
+    "title": {
+      "en": "Damascene Prayer Rug, late 19th c.",
+      "ar": "سجادة صلاة دمشقية، أواخر القرن التاسع عشر",
+      "fr": "Tapis de prière damascène, fin XIXᵉ siècle"
+    },
+    "artist": {
+      "en": "Anonymous Damascene workshop",
+      "ar": "ورشة دمشقية مجهولة",
+      "fr": "Atelier damascène anonyme"
+    },
+    "year": "c. 1890",
+    "category": "object",
+    "medium": {
+      "en": "Hand-knotted wool and silk on cotton",
+      "ar": "صوف وحرير معقود يدوياً على القطن",
+      "fr": "Laine et soie nouées main sur coton"
+    },
+    "dimensions": "146 × 92 cm",
+    "provenance": {
+      "en": "From the personal collection of Mamdouh Kashlan, kept in his Damascus studio.",
+      "ar": "من المجموعة الشخصية للفنان ممدوح قشلان، محفوظة في مرسمه بدمشق.",
+      "fr": "Provenant de la collection personnelle de Mamdouh Kashlan, conservée dans son atelier à Damas."
+    },
+    "description": {
+      "en": "A finely knotted Damascene prayer rug with a recessed mihrab and a quiet floral field, lived with by the artist for several decades.",
+      "ar": "سجادة صلاة دمشقية ذات عقدٍ دقيق ومحراب غائر وحقلٍ زهريّ هادئ، عاش معها الفنان عقوداً عدة.",
+      "fr": "Tapis de prière damascène finement noué, à mihrab en retrait et champ floral discret, conservé par l’artiste pendant plusieurs décennies."
+    },
+    "estimate": { "low": 6500, "high": 9000, "currency": "USD" },
+    "image": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c?auto=format&fit=crop&w=1400&q=80",
+    "status": "available",
+    "featured": true,
+    "createdAt": "2026-01-12T10:00:00.000Z"
+  },
+  {
+    "id": "ottoman-inlaid-table",
+    "title": {
+      "en": "Ottoman Mother-of-Pearl Inlaid Side Table",
+      "ar": "طاولة جانبية عثمانية مطعّمة بالصدف",
+      "fr": "Guéridon ottoman incrusté de nacre"
+    },
+    "artist": {
+      "en": "Damascene craftsman, late Ottoman period",
+      "ar": "حرفيّ دمشقيّ من أواخر العصر العثماني",
+      "fr": "Artisan damascène de la fin de l’époque ottomane"
+    },
+    "year": "c. 1910",
+    "category": "object",
+    "medium": {
+      "en": "Walnut, mother-of-pearl, ebony and bone marquetry",
+      "ar": "خشب الجوز مع تطعيم الصدف والأبنوس والعاج",
+      "fr": "Noyer avec marqueterie de nacre, ébène et os"
+    },
+    "dimensions": "62 × 48 × 48 cm",
+    "provenance": {
+      "en": "Acquired by the artist in Damascus in the 1970s; remained in his living room until his death.",
+      "ar": "اقتناها الفنان في دمشق في سبعينيات القرن الماضي، وبقيت في صالونه حتى رحيله.",
+      "fr": "Acquise par l’artiste à Damas dans les années 1970 ; restée dans son salon jusqu’à sa disparition."
+    },
+    "description": {
+      "en": "A hexagonal Damascene marquetry table of exceptional quality, with dense geometric inlay and patinated edges from long domestic use.",
+      "ar": "طاولة دمشقية سداسية الشكل ذات تطعيمٍ هندسيٍّ كثيف ونوعيةٍ استثنائية، تحمل أثر سنواتٍ طويلة من الاستعمال البيتيّ.",
+      "fr": "Guéridon damascène hexagonal de qualité exceptionnelle, à marqueterie géométrique dense et arêtes patinées par un long usage domestique."
+    },
+    "estimate": { "low": 3200, "high": 4500, "currency": "USD" },
+    "image": "https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=1400&q=80",
+    "status": "available",
+    "featured": true,
+    "createdAt": "2026-01-12T10:05:00.000Z"
+  },
+  {
+    "id": "italian-still-life",
+    "title": {
+      "en": "Still Life with Pomegranates",
+      "ar": "حياة صامتة مع رمّان",
+      "fr": "Nature morte aux grenades"
+    },
+    "artist": {
+      "en": "Italian school, mid-20th c.",
+      "ar": "مدرسة إيطالية، منتصف القرن العشرين",
+      "fr": "École italienne, milieu du XXᵉ siècle"
+    },
+    "year": "c. 1955",
+    "category": "painting",
+    "medium": {
+      "en": "Oil on canvas",
+      "ar": "زيت على قماش",
+      "fr": "Huile sur toile"
+    },
+    "dimensions": "55 × 70 cm",
+    "provenance": {
+      "en": "Acquired by Kashlan during his student years in Rome and brought back to Damascus.",
+      "ar": "اقتناها قشلان خلال سنوات دراسته في روما وأعادها معه إلى دمشق.",
+      "fr": "Acquise par Kashlan durant ses années d’étude à Rome et rapportée à Damas."
+    },
+    "description": {
+      "en": "A warm Italian still life on canvas, kept by the artist as a souvenir of his formative years at the Accademia di Belle Arti.",
+      "ar": "لوحة حياةٍ صامتة إيطالية دافئة، احتفظ بها الفنان تذكاراً لسنوات تكوينه في أكاديمية الفنون الجميلة.",
+      "fr": "Nature morte italienne aux tons chauds, conservée par l’artiste en souvenir de ses années de formation à l’Accademia di Belle Arti."
+    },
+    "estimate": { "low": 1800, "high": 2500, "currency": "USD" },
+    "image": "https://images.unsplash.com/photo-1578926375605-eaf7559b1458?auto=format&fit=crop&w=1400&q=80",
+    "status": "available",
+    "featured": true,
+    "createdAt": "2026-01-12T10:10:00.000Z"
+  },
+  {
+    "id": "old-damascus-photograph",
+    "title": {
+      "en": "Hand-tinted photograph of Bab Touma, 1930s",
+      "ar": "صورة ملوّنة يدوياً لباب توما، ثلاثينيات القرن العشرين",
+      "fr": "Photographie colorisée à la main de Bab Touma, années 1930"
+    },
+    "artist": {
+      "en": "Damascene studio photographer",
+      "ar": "مصوّر استوديو دمشقي",
+      "fr": "Photographe de studio damascène"
+    },
+    "year": "c. 1935",
+    "category": "personal",
+    "medium": {
+      "en": "Silver gelatin print, hand-tinted, in original frame",
+      "ar": "طبعة جيلاتين فضي مع تلوينٍ يدويّ، في إطارها الأصلي",
+      "fr": "Tirage gélatino-argentique colorisé à la main, dans son cadre d’origine"
+    },
+    "dimensions": "28 × 36 cm (with frame)",
+    "provenance": {
+      "en": "Family photograph that hung in the artist’s home throughout his life.",
+      "ar": "صورة عائلية بقيت معلّقة في منزل الفنان طوال حياته.",
+      "fr": "Photographie de famille restée accrochée chez l’artiste toute sa vie."
+    },
+    "description": {
+      "en": "A serene early image of Bab Touma, gently coloured by hand, evocative of the Damascus the artist would later paint a thousand times.",
+      "ar": "صورةٌ هادئة مبكرة لباب توما، مُلوّنة يدوياً بلطف، تستحضر دمشق التي سيرسمها الفنان لاحقاً ألف مرة.",
+      "fr": "Image sereine et ancienne de Bab Touma, délicatement colorisée à la main, évoquant la Damas que l’artiste peindra mille fois plus tard."
+    },
+    "estimate": { "low": 750, "high": 1100, "currency": "USD" },
+    "image": "https://images.unsplash.com/photo-1582731603402-0e92a93b4a01?auto=format&fit=crop&w=1400&q=80",
+    "status": "available",
+    "featured": false,
+    "createdAt": "2026-01-12T10:15:00.000Z"
+  },
+  {
+    "id": "ottoman-quran",
+    "title": {
+      "en": "Bound Ottoman Qur’an, 19th c.",
+      "ar": "مصحف عثماني مجلّد، القرن التاسع عشر",
+      "fr": "Coran ottoman relié, XIXᵉ siècle"
+    },
+    "artist": {
+      "en": "Anonymous Ottoman scribe",
+      "ar": "ناسخ عثماني مجهول",
+      "fr": "Copiste ottoman anonyme"
+    },
+    "year": "c. 1860",
+    "category": "manuscript",
+    "medium": {
+      "en": "Ink, gold and pigment on laid paper, leather binding",
+      "ar": "حبر وذهب وأصباغ على ورق مضلّع، تجليد جلدي",
+      "fr": "Encre, or et pigments sur papier vergé, reliure de cuir"
+    },
+    "dimensions": "21 × 14 cm",
+    "provenance": {
+      "en": "Family heirloom kept in the artist’s library and frequently consulted by him.",
+      "ar": "إرث عائليّ محفوظ في مكتبة الفنان، كان يرجع إليه باستمرار.",
+      "fr": "Héritage familial conservé dans la bibliothèque de l’artiste et fréquemment consulté par lui."
+    },
+    "description": {
+      "en": "A finely illuminated 19th-century Ottoman Qur’an in its original leather binding, with gilded sura headings.",
+      "ar": "مصحف عثماني من القرن التاسع عشر، مزخرف بدقّة، في تجليده الجلدي الأصلي، مع تذهيبات لعناوين السور.",
+      "fr": "Coran ottoman du XIXᵉ siècle finement enluminé, dans sa reliure de cuir d’origine, avec en-têtes de sourates dorés."
+    },
+    "estimate": { "low": 4200, "high": 5800, "currency": "USD" },
+    "image": "https://images.unsplash.com/photo-1581929955747-c5fe73c1b2dc?auto=format&fit=crop&w=1400&q=80",
+    "status": "reserved",
+    "featured": false,
+    "createdAt": "2026-01-12T10:20:00.000Z"
+  },
+  {
+    "id": "brass-coffee-set",
+    "title": {
+      "en": "Engraved Brass Coffee Service",
+      "ar": "طقم قهوة نحاسي محفور",
+      "fr": "Service à café en laiton gravé"
+    },
+    "artist": {
+      "en": "Damascene metalworker, early 20th c.",
+      "ar": "نقّاش نحاس دمشقي، أوائل القرن العشرين",
+      "fr": "Dinandier damascène, début XXᵉ siècle"
+    },
+    "year": "c. 1920",
+    "category": "personal",
+    "medium": {
+      "en": "Hand-engraved brass, copper-tinned interior",
+      "ar": "نحاس محفور يدوياً مع طلاء قصدير من الداخل",
+      "fr": "Laiton gravé à la main, étamé à l’intérieur"
+    },
+    "dimensions": "Tray Ø 42 cm, with three cezve",
+    "provenance": {
+      "en": "Used in the artist’s home for receiving guests and family.",
+      "ar": "كان يُستخدم في منزل الفنان لاستقبال الضيوف والعائلة.",
+      "fr": "Utilisé dans la maison de l’artiste pour recevoir les invités et la famille."
+    },
+    "description": {
+      "en": "A complete Damascene brass coffee service, deeply patinated and finely engraved with classic arabesque motifs.",
+      "ar": "طقم قهوة دمشقيّ نحاسيّ كامل، بزنجارٍ عميق وزخارف أرابيسك دقيقة.",
+      "fr": "Service à café damascène en laiton complet, profondément patiné et finement gravé de motifs arabesques classiques."
+    },
+    "estimate": { "low": 1200, "high": 1700, "currency": "USD" },
+    "image": "https://images.unsplash.com/photo-1597256013060-43f0a51b1ed1?auto=format&fit=crop&w=1400&q=80",
+    "status": "available",
+    "featured": false,
+    "createdAt": "2026-01-12T10:25:00.000Z"
+  }
+]

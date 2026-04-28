@@ -1,0 +1,139 @@
+{
+  "lead": {
+    "en": "A life given to painting Damascus.",
+    "ar": "حياةٌ كاملة وُهبت لرسم دمشق.",
+    "fr": "Une vie consacrée à peindre Damas."
+  },
+  "sections": [
+    {
+      "id": "early-life",
+      "heading": {
+        "en": "Early Life in Old Damascus",
+        "ar": "النشأة في دمشق القديمة",
+        "fr": "Jeunesse dans la vieille ville de Damas"
+      },
+      "body": {
+        "en": "Mamdouh Kashlan was born in 1929 in Damascus, and grew up among the courtyards, alleys, and minarets of the Old City. The textures, sounds and family rituals of Damascene life would later become the permanent subject of his painting.",
+        "ar": "وُلد ممدوح قشلان في دمشق عام ١٩٢٩، ونشأ بين باحات وأزقّة ومآذن المدينة القديمة. أصبحت ملمسات الحياة الدمشقية وأصواتها وطقوسها العائلية فيما بعد الموضوع الدائم في رسمه.",
+        "fr": "Mamdouh Kashlan naît en 1929 à Damas et grandit parmi les cours, les ruelles et les minarets de la vieille ville. Les textures, les sons et les rituels familiaux de la vie damascène deviendront le sujet permanent de sa peinture."
+      }
+    },
+    {
+      "id": "rome",
+      "heading": {
+        "en": "Years in Rome",
+        "ar": "سنوات روما",
+        "fr": "Les années romaines"
+      },
+      "body": {
+        "en": "He travelled to Rome to study at the Accademia di Belle Arti, where he specialised in painting, engraving and the graphic arts, graduating in 1957. The discipline of European academic training met, in his work, an unbroken loyalty to his city of origin.",
+        "ar": "سافر إلى روما ودرس في أكاديمية الفنون الجميلة، وتخصّص في التصوير والحفر والفنون التخطيطية، ليتخرّج عام ١٩٥٧. التقت في أعماله صرامة الأكاديمية الأوروبية مع وفاءٍ راسخٍ لمدينته الأم.",
+        "fr": "Il part étudier à l’Accademia di Belle Arti à Rome, où il se spécialise en peinture, gravure et arts graphiques, et obtient son diplôme en 1957. La rigueur de la formation académique européenne y rencontre une fidélité intacte à sa ville natale."
+      }
+    },
+    {
+      "id": "return",
+      "heading": {
+        "en": "Return to Syria",
+        "ar": "العودة إلى سوريا",
+        "fr": "Retour en Syrie"
+      },
+      "body": {
+        "en": "Returning to Syria, Kashlan dedicated himself to building a modern Syrian visual language: figurative, warm, bound to memory, and unembarrassed by tenderness. His first exhibition at the National Museum in Damascus took place in 1958.",
+        "ar": "بعد عودته إلى سوريا، كرّس ممدوح قشلان نفسه لبناء لغةٍ بصريةٍ سوريةٍ حديثة: تشخيصية، دافئة، مشدودة إلى الذاكرة، ولا تخجل من الحنان. أقام معرضه الأول في المتحف الوطني بدمشق عام ١٩٥٨.",
+        "fr": "De retour en Syrie, Kashlan se consacre à la construction d’un langage visuel syrien moderne : figuratif, chaleureux, lié à la mémoire, et sans pudeur dans la tendresse. Sa première exposition au Musée national de Damas a lieu en 1958."
+      }
+    },
+    {
+      "id": "institutions",
+      "heading": {
+        "en": "A Builder of Institutions",
+        "ar": "بانٍ للمؤسسات الفنية",
+        "fr": "Bâtisseur d’institutions"
+      },
+      "body": {
+        "en": "He was a founder of the Fine Arts Syndicate in Syria and a founding member of the Arab Artists Union, helping to give generations of Arab painters a professional and collective voice.",
+        "ar": "كان من مؤسسي نقابة الفنون الجميلة في سوريا، وعضواً مؤسساً في اتحاد الفنانين العرب، فأسهم في منح أجيالٍ من الفنانين العرب صوتاً مهنياً جامعاً.",
+        "fr": "Il est l’un des fondateurs du Syndicat des Beaux-Arts en Syrie et membre fondateur de l’Union des artistes arabes, contribuant à donner à des générations de peintres arabes une voix professionnelle et collective."
+      }
+    },
+    {
+      "id": "ebla",
+      "heading": {
+        "en": "Ebla Gallery",
+        "ar": "صالة إيبلا",
+        "fr": "La Galerie Ebla"
+      },
+      "body": {
+        "en": "In 1980 he founded and directed Ebla Gallery in Damascus, one of the most important private galleries in the country, which became a meeting place for Syrian and Arab modernists.",
+        "ar": "في عام ١٩٨٠ أسّس وأدار صالة إيبلا في دمشق، التي أصبحت من أهم الصالات الخاصة في البلاد، وملتقىً للفنانين السوريين والعرب المعاصرين.",
+        "fr": "En 1980, il fonde et dirige la Galerie Ebla à Damas, l’une des plus importantes galeries privées du pays, devenue un lieu de rendez-vous des modernistes syriens et arabes."
+      }
+    },
+    {
+      "id": "teaching",
+      "heading": {
+        "en": "Teaching and Public Service",
+        "ar": "التدريس والخدمة العامة",
+        "fr": "Enseignement et service public"
+      },
+      "body": {
+        "en": "Alongside his studio practice he taught widely and served in the Ministry of Education, shaping arts curricula and supporting younger artists across the country.",
+        "ar": "إلى جانب مرسمه، درّس على نطاق واسع وعمل في وزارة التربية، وشارك في صياغة مناهج الفنون ودعم الفنانين الشباب في طول البلاد وعرضها.",
+        "fr": "Parallèlement à son atelier, il enseigne largement et sert au sein du ministère de l’Éducation, façonnant les programmes artistiques et soutenant les jeunes artistes à travers le pays."
+      }
+    },
+    {
+      "id": "writing",
+      "heading": {
+        "en": "Books and Writings",
+        "ar": "المؤلفات",
+        "fr": "Écrits"
+      },
+      "body": {
+        "en": "He authored several books and essays on Syrian and Arab artists, contributing a written record of a generation that was reshaping the visual culture of the Arab world.",
+        "ar": "ألّف عدداً من الكتب والدراسات حول الفنانين السوريين والعرب، فأسهم في توثيق جيلٍ كان يُعيد تشكيل الثقافة البصرية في العالم العربي.",
+        "fr": "Il est l’auteur de plusieurs livres et essais consacrés aux artistes syriens et arabes, contribuant à une trace écrite d’une génération qui transformait la culture visuelle du monde arabe."
+      }
+    },
+    {
+      "id": "world",
+      "heading": {
+        "en": "Exhibitions and Museum Collections",
+        "ar": "المعارض والمتاحف",
+        "fr": "Expositions et collections muséales"
+      },
+      "body": {
+        "en": "His paintings were shown in over one hundred exhibitions worldwide and entered the collections of major museums in Syria, Egypt, Lebanon, France, North Africa and Europe.",
+        "ar": "عُرضت لوحاته في أكثر من مئة معرضٍ حول العالم، ودخلت مجموعات متاحف كبرى في سوريا ومصر ولبنان وفرنسا وشمال إفريقيا وأوروبا.",
+        "fr": "Ses peintures ont été présentées dans plus de cent expositions à travers le monde et sont entrées dans les collections de grands musées en Syrie, Égypte, Liban, France, Afrique du Nord et Europe."
+      }
+    },
+    {
+      "id": "philosophy",
+      "heading": {
+        "en": "Artistic Philosophy",
+        "ar": "الفلسفة الفنية",
+        "fr": "Philosophie artistique"
+      },
+      "body": {
+        "en": "Kashlan painted from emotion and from memory. His warm, luminous palette — the ivories, golds, greens and burgundies of old Damascus — was never decorative; it was the colour of an inner life formed by family, faith and place.",
+        "ar": "رسم قشلان من العاطفة ومن الذاكرة. لم تكن ألوانه الدافئة المضيئة — العاج والذهبي والأخضر والعنّابي الدمشقي — زينةً، بل كانت لون حياةٍ داخليةٍ صاغتها الأسرة والإيمان والمكان.",
+        "fr": "Kashlan peignait depuis l’émotion et la mémoire. Sa palette chaude et lumineuse — les ivoires, les ors, les verts et les bordeaux du vieux Damas — n’était jamais décorative ; elle était la couleur d’une vie intérieure formée par la famille, la foi et le lieu."
+      }
+    },
+    {
+      "id": "passing",
+      "heading": {
+        "en": "His Passing",
+        "ar": "الرحيل",
+        "fr": "Sa disparition"
+      },
+      "body": {
+        "en": "He passed away in August 2022, after more than sixty years of artistic practice. This site keeps his memory and his vision in continuous view.",
+        "ar": "رحل في آب ٢٠٢٢، بعد أكثر من ستين عاماً من الممارسة الفنية. يحفظ هذا الموقع ذاكرته ورؤيته في حضورٍ دائم.",
+        "fr": "Il s’éteint en août 2022, après plus de soixante années de pratique artistique. Ce site garde sa mémoire et sa vision en présence continue."
+      }
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "site": {
+    "name": "Mamdouh Kashlan",
+    "tagline": "Un des pères fondateurs du modernisme syrien",
+    "memorialOf": "À la mémoire du peintre damascène",
+    "footerNote": "Un monument numérique préservant l’héritage de l’un des plus importants artistes modernes de Syrie.",
+    "rights": "Tous droits réservés"
+  },
+  "nav": {
+    "home": "Accueil",
+    "biography": "Biographie",
+    "timeline": "Chronologie",
+    "collection": "La Collection",
+    "contact": "Contact",
+    "admin": "Admin"
+  },
+  "home": {
+    "eyebrow": "1929 — 2022",
+    "subtitle": "Un des pères fondateurs du modernisme syrien",
+    "intro": "Mamdouh Kashlan a peint Damas à travers ses habitants, ses cours, ses ruelles et ses minarets, transformant la vie quotidienne en un vocabulaire de chaleur, de mémoire et d’appartenance. Cette archive préserve sa vie, sa carrière et une sélection d’œuvres et d’objets issus de sa collection personnelle.",
+    "quote": "Je présente Damas à travers ma vision de ses nobles habitants, de ses maisons, de ses ruelles et de ses minarets.",
+    "quoteAttribution": "— Mamdouh Kashlan",
+    "exploreLife": "Découvrir sa vie",
+    "viewCollection": "Voir la collection",
+    "highlights": "Moments choisis",
+    "featuredCollection": "De la collection personnelle",
+    "featuredCollectionNote": "Une sélection de peintures, d’objets et d’effets rares provenant de la maison de l’artiste.",
+    "viewAll": "Voir l’ensemble de la collection",
+    "milestones": {
+      "born": "Naissance à Damas",
+      "rome": "Études à Rome",
+      "syndicate": "Fonde le Syndicat des Beaux-Arts en Syrie",
+      "ebla": "Fonde la Galerie Ebla, Damas"
+    }
+  },
+  "bio": {
+    "title": "Biographie",
+    "lead": "Une vie consacrée à peindre Damas.",
+    "sections": {
+      "earlyLife": "Jeunesse dans la vieille ville de Damas",
+      "rome": "Les années romaines",
+      "return": "Retour en Syrie",
+      "institutions": "Bâtisseur d’institutions",
+      "ebla": "La Galerie Ebla",
+      "teaching": "Enseignement et service public",
+      "writing": "Écrits",
+      "world": "Expositions et collections muséales",
+      "philosophy": "Philosophie artistique",
+      "passing": "Sa disparition"
+    },
+    "earlyLife": "Mamdouh Kashlan naît en 1929 à Damas et grandit parmi les cours, les ruelles et les minarets de la vieille ville. Les textures, les sons et les rituels familiaux de la vie damascène deviendront le sujet permanent de sa peinture.",
+    "rome": "Il part étudier à l’Accademia di Belle Arti à Rome, où il se spécialise en peinture, gravure et arts graphiques, et obtient son diplôme en 1957. La rigueur de la formation académique européenne y rencontre une fidélité intacte à sa ville natale.",
+    "return": "De retour en Syrie, Kashlan se consacre à la construction d’un langage visuel syrien moderne : figuratif, chaleureux, lié à la mémoire, et sans pudeur dans la tendresse. Sa première exposition au Musée national de Damas a lieu en 1958.",
+    "institutions": "Il est l’un des fondateurs du Syndicat des Beaux-Arts en Syrie et membre fondateur de l’Union des artistes arabes, contribuant à donner à des générations de peintres arabes une voix professionnelle et collective.",
+    "ebla": "En 1980, il fonde et dirige la Galerie Ebla à Damas, l’une des plus importantes galeries privées du pays, devenue un lieu de rendez-vous des modernistes syriens et arabes.",
+    "teaching": "Parallèlement à son atelier, il enseigne largement et sert au sein du ministère de l’Éducation, façonnant les programmes artistiques et soutenant les jeunes artistes à travers le pays.",
+    "writing": "Il est l’auteur de plusieurs livres et essais consacrés aux artistes syriens et arabes, contribuant à une trace écrite d’une génération qui transformait la culture visuelle du monde arabe.",
+    "world": "Ses peintures ont été présentées dans plus de cent expositions à travers le monde et sont entrées dans les collections de grands musées en Syrie, Égypte, Liban, France, Afrique du Nord et Europe.",
+    "philosophy": "Kashlan peignait depuis l’émotion et la mémoire. Sa palette chaude et lumineuse — les ivoires, les ors, les verts et les bordeaux du vieux Damas — n’était jamais décorative ; elle était la couleur d’une vie intérieure formée par la famille, la foi et le lieu.",
+    "passing": "Il s’éteint en août 2022, après plus de soixante années de pratique artistique. Ce site garde sa mémoire et sa vision en présence continue."
+  },
+  "timeline": {
+    "title": "Une chronologie",
+    "lead": "Six décennies de pratique, entre Damas, Rome et le monde."
+  },
+  "collection": {
+    "title": "La Collection",
+    "lead": "Une sélection d’œuvres, d’objets et d’effets de la collection personnelle de Mamdouh Kashlan. Ces pièces ne sont pas les peintures de l’artiste — ce sont des œuvres avec lesquelles il a vécu, qu’il a rassemblées et chéries.",
+    "filters": "Filtrer par catégorie",
+    "all": "Tout",
+    "featured": "Sélection",
+    "available": "Disponible",
+    "reserved": "Réservé",
+    "sold": "Acquis",
+    "estimate": "Estimation",
+    "request": "Demander des informations",
+    "back": "Retour à la collection",
+    "noItems": "Aucune pièce ne correspond à ce filtre pour le moment.",
+    "categories": {
+      "painting": "Peintures",
+      "object": "Objets et décor",
+      "manuscript": "Manuscrits et livres",
+      "personal": "Effets personnels"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Pour les collectionneurs, galeries, musées et la famille. Chaque message reçoit une réponse personnelle.",
+    "name": "Nom complet",
+    "email": "Email",
+    "phone": "Téléphone (facultatif)",
+    "subject": "Sujet",
+    "message": "Message",
+    "type": "Type de demande",
+    "types": {
+      "collector": "Collectionneur",
+      "gallery": "Galerie / Musée",
+      "buyer": "Demande d’acquisition",
+      "press": "Presse",
+      "family": "Famille / personnel"
+    },
+    "whatsapp": "Préférer WhatsApp",
+    "send": "Envoyer",
+    "sending": "Envoi…",
+    "success": "Merci. Votre message a été reçu et recevra une réponse personnelle.",
+    "error": "Une erreur est survenue. Merci de réessayer ou de nous écrire directement.",
+    "location": "Damas, Syrie"
+  },
+  "admin": {
+    "loginTitle": "Administrateur",
+    "loginLead": "Connectez-vous pour gérer l’archive.",
+    "email": "Email",
+    "password": "Mot de passe",
+    "signIn": "Se connecter",
+    "signOut": "Se déconnecter",
+    "invalid": "Identifiants invalides.",
+    "dashboard": "Tableau de bord",
+    "manage": {
+      "collection": "Collection",
+      "biography": "Biographie",
+      "timeline": "Chronologie",
+      "inquiries": "Demandes",
+      "home": "Page d’accueil"
+    },
+    "newItem": "Nouvelle pièce",
+    "save": "Enregistrer",
+    "saved": "Enregistré",
+    "delete": "Supprimer",
+    "confirmDelete": "Supprimer cette pièce ?",
+    "fields": {
+      "title": "Titre",
+      "artist": "Artiste / Auteur",
+      "year": "Année",
+      "category": "Catégorie",
+      "medium": "Technique",
+      "dimensions": "Dimensions",
+      "provenance": "Provenance",
+      "description": "Description",
+      "estimate": "Estimation",
+      "currency": "Devise",
+      "image": "URL de l’image",
+      "status": "Statut",
+      "featured": "Sélection"
+    }
+  },
+  "common": {
+    "readMore": "Lire la suite",
+    "loading": "Chargement…",
+    "year": "Année",
+    "language": "Langue"
+  }
+}
